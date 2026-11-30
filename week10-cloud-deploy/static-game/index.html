@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velvet Corridor | Branching Story Game</title>
+    <link rel="icon" type="image/png" href="../../icons8-favicon-50.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="stage">
+        <header class="hud">
+            <div class="hud-left">
+                <span class="pill">VELVET CORRIDOR</span>
+                <span class="pill subtle" id="attitudePill">ATTITUDE: NEUTRAL (0)</span>
+            </div>
+            <button id="restartBtn" class="btn-ghost" type="button">Restart</button>
+        </header>
+
+        <!-- Character Stage -->
+        <section class="characters" aria-label="Character stage">
+            <div class="char-card">
+                <img src="you.jpg" alt="You (Traveler)" class="avatar-img">
+                <span class="char-name">YOU (Traveler)</span>
+            </div>
+
+            <div class="char-card" id="nyxCard">
+                <img src="nyx.png" alt="Nyx, the Corridor Archivist" class="avatar-img nyx-img">
+                <span class="char-name">NYX · <em id="nyxMood">curious</em></span>
+            </div>
+        </section>
+
+        <!-- Dialogue Box -->
+        <section class="dialogue-box">
+            <div class="speaker" id="speakerName">NYX</div>
+            <p class="dialogue-text" id="dialogueText"></p>
+            <div class="choices" id="choicesBox"></div>
+            <div class="ending-banner hidden" id="endingBanner">
+                <h2 id="endingTitle"></h2>
+                <p id="endingDesc"></p>
+                <p class="telemetry-note" id="telemetryNote"></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="game.js"></script>
+</body>
+</html>
